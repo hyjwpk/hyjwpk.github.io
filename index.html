@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chen Wang's academic homepage. Research in algorithm-system co-design for atomistic foundation models (AI for Science and AI Infra).">
+  <meta name="theme-color" content="#fafafa">
+  <title>Chen Wang</title>
+  <link rel="stylesheet" href="styles.css?v=20261223-2">
+  <script src="abstracts.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-header">
+        <div class="hero-info">
+          <h1>Chen Wang</h1>
+          <p class="subtitle">Ph.D. Student, Institute of Computing Technology, CAS</p>
+        </div>
+        <nav class="nav-sections" aria-label="Main navigation">
+          <span class="nav-group">
+            <a href="#education">Education</a>
+            <a href="#research">Research</a>
+            <a href="#publications">Publications</a>
+          </span>
+          <span class="nav-group">
+            <a href="#awards">Awards</a>
+            <a href="#service">Service</a>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="intro-header" aria-labelledby="greeting">
+        <div class="intro-content">
+          <div class="intro-text">
+            <h2 class="greeting" id="greeting">Hi, I'm Chen!</h2>
+            <p class="intro-quote">I am a Ph.D. student at the State Key Lab of Processors, ICT, CAS, advised by Prof. <a href="https://people.ucas.ac.cn/~jiaweile">Weile Jia</a>. My research focuses on <strong>algorithm–system co-design for atomistic foundation models</strong>, spanning AI for Science and AI Infra.</p>
+            <ul class="intro-links" aria-label="Contact and profiles">
+              <li><a href="mailto:wchen2922@gmail.com">Email</a></li>
+              <li><a href="https://github.com/hyjwpk">GitHub</a></li>
+              <li><a href="https://orcid.org/0009-0006-7542-8281">ORCID</a></li>
+            </ul>
+          </div>
+          <div class="intro-image">
+            <img src="assets/profile-avatar.png" width="400" height="400" alt="Chen Wang's avatar">
+          </div>
+        </div>
+      </section>
+
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <ul class="record-list">
+          <li>
+            <div class="education-heading">
+              <h3><a href="https://www.ict.ac.cn/">Institute of Computing Technology, CAS</a> / <a href="https://www.ucas.ac.cn/" title="University of Chinese Academy of Sciences" aria-label="University of Chinese Academy of Sciences (UCAS)">UCAS</a></h3>
+              <span class="record-date">2024–2029 (expected)</span>
+            </div>
+            <div class="education-details">
+              <p>Ph.D.</p>
+              <p>Computer Science and Technology</p>
+              <p class="education-gpa">GPA 3.91/4.0 (<strong>16/188</strong>)</p>
+            </div>
+            <p>Advised by <a href="https://people.ucas.ac.cn/~jiaweile">Weile Jia</a></p>
+            <p>Direct Ph.D. admission by recommendation, <strong>95</strong> (<strong>3/227</strong>)</p>
+          </li>
+          <li>
+            <div class="education-heading">
+              <h3><a href="https://www.ustc.edu.cn/">University of Science and Technology of China</a></h3>
+              <span class="record-date">2020–2024</span>
+            </div>
+            <div class="education-details">
+              <p>B.Eng.</p>
+              <p>Computer Science and Technology</p>
+              <p class="education-gpa">GPA 3.93/4.3 (<strong>10/178</strong>)</p>
+            </div>
+            <p>Shaanxi Gaokao, <strong>686</strong> (<strong>top 0.14%</strong>)</p>
+            <p>CET-4 <strong>611</strong> / CET-6 <strong>568</strong></p>
+            <p>CCF CSP Certification, <strong>top 1.97%</strong></p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">Research</h2>
+        <p class="research-summary">I work on algorithm–system co-design for atomistic foundation models, using neural networks to learn atomic-scale physical laws, replace costly quantum-chemical calculations, and enable larger-scale, longer-timescale molecular dynamics simulations.</p>
+        <ul class="record-list">
+          <li>
+            <h3>AI for Science</h3>
+            <p>Benchmarks, Model Architecture, LoRA, Pruning, Distillation, Speculative Sampling, Scientific&nbsp;Applications.</p>
+          </li>
+          <li>
+            <h3>AI Infra</h3>
+            <p>Hybrid Parallelism (DP/EP/GP), Distributed Inference, Load Balancing, CUDA Graph, Kernel Optimization.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="highlighted-work" id="publications" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
+        <div class="publications-list">
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/so3-pruning.png" width="1200" height="737" alt="Structural alignment, pruning, and retraining for SO(3) equivariant models">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">Compact SO(3) Equivariant Atomistic Foundation Models via Structural Pruning</h3>
+                <p class="pub-authors"><strong>Chen Wang</strong>, Siyu Hu, Guangming Tan, Weile Jia</p>
+                <p class="pub-venue"><strong>NeurIPS 2026</strong> <span class="pub-rank">CCF A</span> <span class="pub-status-oral">Oral</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-so3-pruning" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://arxiv.org/abs/2605.08885">Paper</a>
+                  <a href="https://github.com/HPC-AI-Team/SO3-Pruning">Code</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-so3-pruning" hidden>
+              SO(3) equivariant graph neural networks have become the dominant paradigm for atomistic
+              foundation models, achieving high accuracy and data efficiency by building rotational symmetry
+              directly into the architecture. Yet the computational cost of their higher-order tensor
+              operations creates a tough trade-off between model accuracy and inference efficiency. In this
+              paper, we propose a structural pruning method for SO(3) equivariant atomistic foundation
+              models to bridge this accuracy-efficiency gap. The pruning is applied along the channel and
+              order dimensions, with each irreducible representation kept or removed as a complete block,
+              thereby retaining SO(3) equivariance. Starting from a large checkpoint, the pruned model
+              substantially reduces the inference cost while retaining higher accuracy than an independently
+              trained small model. The pruned MACE-MP model outperforms the official from-scratch trained
+              small model on 7 of 9 metrics on the Matbench Discovery leaderboard. In terms of efficiency,
+              compressed MACE-MP and MACE-OFF models contain 1.5× to 4× fewer parameters and require 2.5× to
+              4× less pre-training compute than training a small model from scratch. For downstream
+              applications, fine-tuning the pruned model reduces energy and force errors by 70.1% and 34.4%
+              compared to training task-specific models from scratch across eight representative downstream
+              datasets. We demonstrate that the method generalizes to other SO(3) equivariant architectures
+              (SevenNet, eSCN) and can be combined with quantization and knowledge distillation for further
+              gains.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/trimso2.png" width="1200" height="627" loading="lazy" alt="Comparison of the conventional SO(2) dataflow and the fused TrimSO(2) dataflow">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">TrimSO(2): Fast and Memory-Efficient Training of Equivariant Interatomic Potentials</h3>
+                <p class="pub-authors"><strong>Chen Wang</strong>, Yuanchang Zhou, Guangming Tan, Mingzhen Li, Weile Jia</p>
+                <p class="pub-venue"><strong>ICLR 2027</strong> <span class="pub-rank">CCF A</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-trimso2" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://arxiv.org/abs/2610.20029">Paper</a>
+                  <a href="https://github.com/HPC-AI-Team/LunaEquivariance">Code</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-trimso2" hidden>
+              Equivariant interatomic potentials enable accurate and efficient simulations of molecules and
+              materials. Among them, models based on SO(2) convolutions reduce the cost of tensor products
+              and achieve state-of-the-art accuracy, but their training remains time-consuming and
+              memory-intensive. Existing training implementations materialize large edge tensors for
+              representation transformations surrounding dense matrix multiplications, increasing memory
+              usage and data movement. We observe that these transformations can be integrated into the
+              model’s existing dataflow, avoiding separate intermediate materialization. We introduce
+              TrimSO(2), a fast and memory-efficient algorithm for SO(2)-based equivariant models. It
+              realizes this principle through rotation on gather, recombination with activation, and inverse
+              rotation on reduction, with support for the higher-order differentiation required for
+              training. By avoiding intermediate materialization, TrimSO(2) delivers 2.71–16.73× operator
+              speedups across forward, backward, and double backward and reduces model-level high-bandwidth
+              memory traffic by 3.81–9.88×. Finally, TrimSO(2) achieves 2.07–2.94× training speedups and
+              1.53–3.16× reductions in peak training memory over PyTorch implementations for official eSEN,
+              UMA, and EquiformerV3 workloads on A100 and H100 GPUs.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/elora.png" width="1200" height="871" loading="lazy" alt="Panel (b) showing ELoRA's low-rank adaptation of an equivariant tensor product">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">ELoRA: Low-Rank Adaptation for Equivariant GNNs</h3>
+                <p class="pub-authors"><strong>Chen Wang</strong>, Siyu Hu, Guangming Tan, Weile Jia</p>
+                <p class="pub-venue"><strong>ICML 2025</strong> <span class="pub-rank">CCF A</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-elora" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://proceedings.mlr.press/v267/wang25al.html">Paper</a>
+                  <a href="https://github.com/hyjwpk/ELoRA">Code</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-elora" hidden>
+              Pre-trained interatomic potentials have become a new paradigm for atomistic materials
+              simulations, enabling accurate and efficient predictions across diverse chemical systems.
+              Despite their promise, fine-tuning is often required for complex tasks to achieve high
+              accuracy. Traditional parameter-efficient fine-tuning approaches are effective in NLP and CV.
+              However, when applied to SO(3) equivariant pre-trained interatomic potentials, these methods
+              will inevitably break equivariance—a critical property for preserving physical symmetries. In
+              this paper, we introduce ELoRA (Equivariant Low-Rank Adaptation), a novel fine-tuning method
+              designed specifically for SO(3) equivariant Graph Neural Networks (GNNs), the backbones in
+              multiple pre-trained interatomic potentials. ELoRA adopts a path-dependent decomposition for
+              weights updating which offers two key advantages: (1) it preserves SO(3) equivariance
+              throughout the fine-tuning process, ensuring physically consistent predictions, and (2) it
+              leverages low-rank adaptations to significantly improve data efficiency. We prove that ELoRA
+              maintains equivariance and demonstrate its effectiveness through comprehensive experiments. On
+              the rMD17 organic dataset, ELoRA achieves a 25.5% improvement in energy prediction accuracy
+              and a 23.7% improvement in force prediction accuracy compared to full-parameter fine-tuning.
+              Similarly, across 10 inorganic datasets, ELoRA achieves average improvements of 12.3% and
+              14.4% in energy and force predictions, respectively. Code will be made publicly available at
+              https://github.com/hyjwpk/ELoRA.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/flux.png" width="1200" height="588" loading="lazy" alt="Flux workload prediction and distributed scheduling">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">Flux: Online, Fine-Grained Data Scheduling for Training Machine Learning Interatomic Potentials</h3>
+                <p class="pub-authors">Yuanchang Zhou, <strong>Chen Wang</strong>, Hongtao Xu, Mingzhen Li, Guangming Tan, Weile Jia</p>
+                <p class="pub-venue"><strong>NeurIPS 2026</strong> <span class="pub-rank">CCF A</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-flux" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://openreview.net/forum?id=cTBlOIoXV7">Paper</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-flux" hidden>
+              Large-scale training of machine learning interatomic potentials (MLIPs) increasingly relies on
+              data parallelism over heterogeneous atomistic data. In this setting, atom count captures an
+              important part of the per-rank workload, but structures with similar atom counts can still
+              induce different graph workloads through variations in graph count, cutoff edges, higher-order
+              geometric features, and graph-collation overhead. This makes conventional atom-count batching
+              and offline load tables both incomplete and inflexible, especially when the model
+              architecture, cutoff radius, or data mixture changes. We present Flux, an online
+              workload-aware scheduler for distributed MLIP training. Flux estimates graph-size features
+              from lightweight physical and geometric priors during data loading. It uses calibrated runtime
+              and memory models to form balanced local mini-batches across data-parallel ranks while
+              respecting memory constraints. Without requiring precomputed graph metadata, Flux can be used
+              as a drop-in replacement for the standard distributed sampler, making it flexible and portable
+              across training setups. Across large-scale atomistic datasets and three representative MLIP
+              architectures, eSEN, MatRIS, and AllScAIP, Flux improves training throughput by 2.23–4.76×
+              without degrading convergence.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/lunatp.png" width="1200" height="474" loading="lazy" alt="LunaTP overview showing node-centric execution, path grouping, and product and coefficient reuse">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">LunaTP: Enabling Efficient and Scalable Tensor Product for Equivariant MLIPs</h3>
+                <p class="pub-authors">Yuanchang Zhou, Mingzhen Li, <strong>Chen Wang</strong>, Xiangyu Zhang, Guangming Tan, Weile Jia</p>
+                <p class="pub-venue"><strong>ICLR 2027</strong> <span class="pub-rank">CCF A</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-lunatp" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://arxiv.org/abs/2610.18393">Paper</a>
+                  <a href="https://github.com/HPC-AI-Team/LunaEquivariance">Code</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-lunatp" hidden>
+              Equivariant machine learning interatomic potentials (MLIPs) promise atomistic simulations with
+              accuracy approaching that of quantum-mechanical calculations. However, the high computational
+              cost of their core Clebsch–Gordan tensor product (CGTP) convolutions severely limits model
+              scalability and efficiency. In this paper, we rethink the parallel execution of CGTP
+              convolutions and introduce LunaTP. Built on node-centric execution, LunaTP exploits path-group
+              parallelism and multi-level reuse to accelerate CGTP convolutions and higher-order derivative
+              computation while preserving the underlying mathematical formulation. On an NVIDIA H100 GPU,
+              LunaTP achieves kernel speedups of up to 250.0× over e3nn and 17.1× over OpenEquivariance. It
+              also delivers end-to-end training throughput gains of up to 28.7× over e3nn and 3.11× over
+              OpenEquivariance. Finally, LunaTP demonstrates scalability and robust performance across
+              models, workload scales, and GPUs, delivering substantial acceleration for training and
+              atomistic simulation with high-accuracy equivariant MLIPs.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/matterscale.png" width="1200" height="475" loading="lazy" alt="MatterScale workflow with the LAMMPS loop, graph construction, M3GNet forward and backward passes, and force writeback">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">MatterScale: Scaling Foundation Machine Learning Interatomic Potentials for Billion-Atom Molecular Dynamics on the Next-Generation Supercomputer</h3>
+                <p class="pub-authors">
+                  Xiangyu Zhang<sup>†</sup>, Junwei Feng<sup>†</sup>, Jielan Li, <strong>Chen Wang</strong>, Yan Wang, Yusu Zhang, Hongxia Hao, Wei Hu, Weile Jia
+                  <span class="pub-contribution">(† equal contribution)</span>
+                </p>
+                <p class="pub-venue"><strong>SC 2026</strong> <span class="pub-rank">CCF A</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-matterscale" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://www.computer.org/csdl/proceedings-article/sc/2026/478900b675/2lkuAC94yUU">Paper</a>
+                  <a href="https://doi.org/10.5281/zenodo.21800096">Code</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-matterscale" hidden>
+              Machine learning interatomic potentials have enabled molecular dynamics with ab initio
+              accuracy at greatly reduced cost and at large scale. The field is now shifting toward
+              foundation machine learning interatomic potentials with broader transferability, but these
+              models are harder to scale because message-passing layers complicate distributed communication
+              and two-body and three-body features increase graph-construction cost and memory footprint. We
+              present MatterScale, an end-to-end framework for deploying foundation MLIPs on massively
+              parallel molecular dynamics workloads on a next-generation supercomputer. MatterScale combines
+              a Halo operator for nearest-neighbor inter-layer feature exchange, an ML-based
+              multiple-time-step scheme for higher throughput, layer-wise activation checkpointing for
+              higher per-node capacity, and a parallel graph-construction algorithm. With MatterSim,
+              MatterScale scales to 32,768 GPGPUs with 94% weak scaling efficiency and simulates up to 1.13
+              billion atoms.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/omc-bench.png" width="1200" height="749" loading="lazy" alt="Two OMC-bench tasks and their dataset distributions">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">OMC-bench and AtomBit-OMC: task-aligned benchmarks and robust, interpretable machine-learned interatomic potentials for organic molecular crystals</h3>
+                <p class="pub-authors">
+                  Muyu Lu<sup>†</sup>, Chengxi Zhao<sup>†</sup>, Siyu Hu<sup>†</sup>, Danyang Chen<sup>†</sup>, <strong>Chen Wang</strong><sup>†</sup>, Yixi Zhang, Yaolong Zhang, Man Luo, Fan Yu, Zhuoying Zhu, Bin Jiang, Guangming Tan, Weile Jia, Jun Jiang, Linjiang Chen
+                  <span class="pub-contribution">(† equal contribution)</span>
+                </p>
+                <p class="pub-venue"><strong>npj Computational Materials 2026</strong> <span class="pub-rank">JCR Q1</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-omc-bench" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://www.nature.com/articles/s41524-026-02315-3">Paper</a>
+                  <a href="https://github.com/pic-ai-robotic-chemistry/OMC-bench">Code</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-omc-bench" hidden>
+              Organic molecular crystals (OMCs) underpin key applications in pharmaceuticals and functional
+              materials, but accurate atomistic simulation remains difficult because OMC stability depends
+              on subtle noncovalent interactions, conformational flexibility, and polymorphism. Although
+              machine-learned interatomic potentials (MLIPs) have advanced rapidly for inorganic materials,
+              progress for OMCs has been constrained by (1) the lack of large, physically realistic training
+              data and (2) the lack of task-aligned benchmarks that probe deployment-relevant behaviour.
+              Here we introduce OMC-bench, a benchmark spanning four practical tasks—large-cell OOD
+              force/stress prediction, lattice dynamics, cocrystal relaxation, and polymorph energy
+              ranking—and an extensive OMC training dataset sampled from near-equilibrium to strongly
+              perturbed regimes. Benchmarking off-the-shelf MLIPs reveals a clear transfer gap, with
+              improved but still task-dependent performance at foundation scale. We train OMC-specialized
+              models and develop AtomBit-OMC, a new, efficient SE(3)-equivariant Cartesian-tensor model with
+              physics-informed gating and coupled scalar–equivariant updates. AtomBit-OMC variants achieve
+              strong cross-task performance on OMC-bench, including the lowest cocrystal structural-recovery
+              failure rate and the best polymorph-ranking metrics, while providing qualitative gate-weight
+              maps that highlight chemically relevant covalent and directional noncovalent contacts in
+              representative OMCs. Together, OMC-bench, the OMC training dataset, and AtomBit-OMC provide a
+              practical foundation for accelerating MLIP development in OMC modelling and discovery.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/mlip-distill.png" width="1200" height="764" loading="lazy" alt="Distillation of atomic energies and energy Hessians">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">Architecture-agnostic knowledge distillation for machine-learning interatomic potentials</h3>
+                <p class="pub-authors"><strong>Chen Wang</strong>, Siyu Hu, Guangming Tan, Weile Jia</p>
+                <p class="pub-venue"><strong>Neural Networks 2027</strong> <span class="pub-rank">CCF B</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-mlip-distill" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://doi.org/10.1016/j.neunet.2026.109742">Paper</a>
+                  <a href="https://github.com/hyjwpk/MLIP-Distill">Code</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-mlip-distill" hidden>
+              Atomistic foundation models can achieve near-ab-initio accuracy and strong transferability
+              across molecular and materials systems, but their large parameter counts lead to high
+              inference latency and memory cost, limiting long-time-scale molecular dynamics and
+              resource-constrained deployment. In many practical studies, only a narrow chemical subdomain
+              is required, motivating compact students that preserve the teacher’s physical priors. Existing
+              distillation for Machine-Learning Interatomic Potentials (MLIPs) is still limited by
+              architecture mismatch or incomplete geometric supervision. We propose an architecture-agnostic
+              framework, Joint Atomic Energy–Energy Hessian Distillation, that requires no
+              architecture-specific feature projection. The method combines atomic-energy alignment, which
+              transfers local decomposition priors, with Hessian alignment, which transfers local curvature
+              of the potential energy surface. These two signals are complementary and jointly regularize
+              both decomposition consistency and geometric stability. Under matched training settings, our
+              method consistently improves energy accuracy over a strong Hessian-distillation baseline
+              (average gain: 48.3% on SPICE and 6.7% on MPtrj) while preserving force accuracy. Across
+              teacher–student pairs, it also reduces parameter counts by 79%–98%, enabling fast and
+              deployment-friendly specialized MLIPs for targeted chemical subdomains.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/npc.png" width="1200" height="695" loading="lazy" alt="GPU execution workflow for speculative crystal sampling">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">Accelerating Diffusion-Based Crystal Generation through Efficient Speculative Sampling</h3>
+                <p class="pub-authors"><strong>Chen Wang</strong>, Yuanchang Zhou, Siyu Hu, Mingzhen Li, Guangming Tan, Weile Jia</p>
+                <p class="pub-venue"><strong>NPC 2026</strong> <span class="pub-rank">CCF C</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-npc" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://doi.org/10.1007/978-3-032-46905-2_55">Paper</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-npc" hidden>
+              Crystal diffusion models offer a promising approach to generating structures for new
+              materials, but long sequences of serial denoising steps incur high generation latency and
+              limit rapid iteration in materials design. This paper presents a speculative sampling method
+              for crystal diffusion that constructs candidates using frozen predictions and verifies them in
+              parallel, enabling multiple denoising steps to advance in a single verification round.
+              However, implementing this scheme directly requires the CPU and GPU to coordinate frequently
+              when preparing and verifying proposals, and each batched model call performs more work. To
+              reduce these costs, we combine whole-window CUDA Graph execution for lower CPU–GPU
+              coordination overhead with condition precomputation and model compilation for faster model
+              execution. Experiments on A100, RTX 3090 and H100 GPUs show that our method accelerates
+              CrystalDiT sampling by 10.61–13.27× over the official sequential sampler while maintaining
+              comparable generation quality.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/fastchgnet.png" width="1200" height="756" loading="lazy" alt="Atomic inputs and graph representations used by CHGNet">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">FastCHGNet: Training One Universal Interatomic Potential to 1.5 Hours with 32 GPUs</h3>
+                <p class="pub-authors">Yuanchang Zhou, Siyu Hu, <strong>Chen Wang</strong>, Lin-Wang Wang, Guangming Tan, Weile Jia</p>
+                <p class="pub-venue"><strong>IPDPS 2025</strong> <span class="pub-rank">CCF B</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-fastchgnet" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://doi.org/10.1109/IPDPS64566.2025.00029">Paper</a>
+                  <a href="https://github.com/HPC-AI-Team/FastCHGNet">Code</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-fastchgnet" hidden>
+              Graph neural network universal interatomic potentials (GNN-UIPs) have demonstrated remarkable
+              generalization and transfer capabilities in material discovery and property prediction. These
+              models can accelerate molecular dynamics (MD) simulation by several orders of magnitude while
+              maintaining ab initio accuracy, making them a promising new paradigm in material simulations.
+              One notable example is Crystal Hamiltonian Graph Neural Network (CHGNet), pretrained on the
+              energies, forces, stresses, and magnetic moments from the MPtrj dataset, representing a
+              state-of-the-art GNN-UIP model for charge-informed MD simulations. However, training the
+              CHGNet model is time-consuming(8.3 days on one A100 GPU) for three reasons: (i) requiring
+              multi-layer propagation to reach more distant atom information, (ii) requiring second-order
+              derivatives calculation to finish weights updating and (iii) the implementation of reference
+              CHGNet does not fully leverage the computational capabilities. This paper introduces
+              FastCHGNet, an optimized CHGNet, with three contributions: Firstly, we design innovative
+              Force/Stress Readout modules to decompose Force/Stress prediction. Secondly, we adopt massive
+              optimizations such as kernel fusion, redundancy bypass, etc, to exploit GPU computation power
+              sufficiently. Finally, we extend CHGNet to support multiple GPUs and propose a load-balancing
+              technique to enhance GPU utilization. Numerical results show that FastCHGNet reduces memory
+              footprint by a factor of 3.59. The final training time of FastCHGNet can be decreased to 1.53
+              hours on 32 GPUs without sacrificing model accuracy.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/constructing.png" width="1200" height="849" loading="lazy" alt="Lithium migration paths in LGPS">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">Constructing machine learning interatomic potentials with minimum amount of ab initio data</h3>
+                <p class="pub-authors">Wentao Zhang, Xingxing Wu, <strong>Chen Wang</strong>, Siyu Hu, Yueyang Liu, Lin-Wang Wang</p>
+                <p class="pub-venue"><strong>npj Computational Materials 2026</strong> <span class="pub-rank">JCR Q1</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-constructing" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://www.nature.com/articles/s41524-026-02023-y">Paper</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-constructing" hidden>
+              Machine learning interatomic potentials (MLIP) are powerful tools for using large-scale
+              molecular dynamics (MD) to evaluate material properties, including the performance of
+              solid-state electrolytes (SSEs). While there are many efforts for constructing universal big
+              MLIP models, their accuracies and speeds of inference still need to be improved for many
+              practical applications. Another approach is to develop a system-specific MLIP model relying on
+              active learning strategy. Although much cheaper than training a big model, using the
+              conventional procedure, it still requires large numbers of active learning loops and the
+              corresponding DFT calculations to ensure convergency. Here, we propose a single-shot workflow
+              that significantly accelerates small MLIP model development by leveraging the capabilities of
+              the big model (using MACE as one example) and requiring only a few hundred additional DFT
+              calculations. Our workflow comprises two stages, first the MACE model itself is fine-tuned to
+              make it more accurate for the given system, second a smaller MLIP model (using NEP as one
+              example) is distilled from the fine-tuned MACE model. We employed a MACE-driven sampling
+              strategy, carried out additional DFT calculations without relying on active learning
+              iterations. We show that fine-tuned MACE model can inherit the stability of the pretrained
+              model, and fine-tuning the pretrained MACE model is much more DFT data efficient comparing to
+              training a start-from-scratch NEP model. In the second stage, the fine-tuned MACE model
+              provides the dataset to train the NEP model, allows the final NEP model to carry out large
+              scale MD simulations with competitive accuracy. This integrated workflow establishes a
+              systematic pathway for rapid MLIP development via small additional DFT dataset, with potential
+              applications to many material systems.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/ccl.png" width="1200" height="973" loading="lazy" alt="Molecular structure and packing in the reversible polymorphic transition">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">Efficient fine-tuning of foundation atomistic models for reversible polymorphic phase transitions in organic molecular crystals</h3>
+                <p class="pub-authors">
+                  Muyu Lu<sup>†</sup>, Siyu Hu<sup>†</sup>, Chengxi Zhao<sup>†</sup>, <strong>Chen Wang</strong>, Weile Jia, Guangming Tan, Jun Jiang, Linjiang Chen
+                  <span class="pub-contribution">(† equal contribution)</span>
+                </p>
+                <p class="pub-venue"><strong>Chinese Chemical Letters 2026</strong> <span class="pub-rank">JCR Q1</span></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-ccl" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://doi.org/10.1016/j.cclet.2026.112840">Paper</a>
+                  <a href="https://github.com/pic-ai-robotic-chemistry/FAMs-for-polymorphic-transformations">Code</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-ccl" hidden>
+              Foundation atomistic models—pretrained, general-purpose machine-learned interatomic
+              potentials—offer a promising path toward universal, data-efficient atomistic simulation across
+              chemistry and materials science. However, their ability to capture rare, collective phenomena
+              in complex molecular systems remains largely untested. Here, we systematically evaluate the
+              transferability and fine-tuning of four state-of-the-art foundation atomistic models
+              (MACE-MP-0b, MACE-OFF-small, SevenNet, and CHGNet) for simulating the reversible α ⇌ β
+              polymorphic phase transition in the prototypical organic molecular crystal
+              2,4,5-triiodo-1H-imidazole (tIIm). Out-of-the-box, none of the models can reproduce the
+              complete reversible transition, reflecting their limitations in capturing subtle and finely
+              balanced non-covalent interactions outside their pretraining domain. By contrast, targeted
+              fine-tuning—especially using our recently developed parameter-efficient equivariant low-rank
+              adaptation (ELoRA) method—enables robust simulation of both transition directions and recovers
+              the full collective dynamics of the phase change. Mechanistic analysis reveals a stepwise
+              transition pathway with pronounced asymmetry in energy barriers, consistent with experimental
+              observations. Our results establish practical guidelines for adapting foundation atomistic
+              models to challenging materials phenomena and demonstrate that efficient fine-tuning protocols
+              are essential for realizing the promise of universal, transferable machine-learned interatomic
+              potentials in molecular materials simulation.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="pub-content">
+              <div class="pub-thumbnail">
+                <img src="assets/publications/janus.png" width="1200" height="589" loading="lazy" alt="Overview of the MatRIS-MoE model and distributed training optimizations in Janus">
+              </div>
+              <div class="pub-info">
+                <h3 class="pub-title">Breaking the Training Barrier of Billion-Parameter Universal Machine Learning Interatomic Potentials</h3>
+                <p class="pub-authors">
+                  Yuanchang Zhou<sup>†</sup>, Hongyu Wang<sup>†</sup>, Yiming Du<sup>†</sup>, Yan Wang<sup>†</sup>, Mingzhen Li<sup>†</sup>, Siyu Hu<sup>†</sup>, Xiangyu Zhang, Weijian Liu, <strong>Chen Wang</strong>, Zhuoqiang Guo, Long Wang, Jingde Bu, Yutong Lu, Guangming Tan, Weile Jia
+                  <span class="pub-contribution">(† equal contribution)</span>
+                </p>
+                <p class="pub-venue"><strong>arXiv 2026</strong></p>
+                <div class="pub-links">
+                  <button class="pub-abstract-button" type="button" aria-controls="abstract-janus" aria-expanded="false" aria-label="ABS (abstract)">ABS</button>
+                  <a href="https://arxiv.org/abs/2604.15821">Paper</a>
+                </div>
+              </div>
+            </div>
+            <p class="pub-abstract" id="abstract-janus" hidden>
+              Universal Machine Learning Interatomic Potentials (uMLIPs), pre-trained on massively diverse
+              datasets encompassing inorganic materials and organic molecules across the entire periodic
+              table, serve as foundational models for quantum-accurate physical simulations. However, uMLIP
+              training requires second-order derivatives, which lack corresponding parallel training
+              frameworks; moreover, scaling to the billion-parameter regime causes explosive growth in
+              computation and communication overhead, making its training a tremendous challenge. We
+              introduce MatRIS-MoE, a billion-parameter Mixture-of-Experts model built upon invariant
+              architecture, and Janus, a pioneering high-dimensional distributed training framework for
+              uMLIPs with hardware-aware optimizations. Deployed across two Exascale supercomputers, our
+              code attains a peak performance of 1.2/1.0 EFLOPS (24%/35.5% of theoretical peak) in single
+              precision at over 90% parallel efficiency, compressing the training of billion-parameter
+              uMLIPs from weeks to hours. This work establishes a new high-water mark for AI-for-Science
+              (AI4S) foundation models at Exascale and provides essential infrastructure for rapid
+              scientific discovery.
+            </p>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="awards" aria-labelledby="awards-heading">
+        <h2 id="awards-heading">Awards</h2>
+        <section class="award-group" aria-labelledby="academic-competitions">
+          <h3 id="academic-competitions" class="section-group-heading">Academic Competitions</h3>
+          <ul class="record-list">
+            <li>
+              <div class="record-with-date">
+                <h4>Chinese Mathematics Competitions for College Students</h4>
+                <span class="record-date">2022</span>
+              </div>
+              <p>Provincial First Prize (Non-Mathematics Track)</p>
+            </li>
+            <li>
+              <div class="record-with-date">
+                <h4>Chinese Chemistry Olympiad</h4>
+                <span class="record-date">2019</span>
+              </div>
+              <p>First Prize (Preliminary Round)</p>
+            </li>
+          </ul>
+        </section>
+        <section class="award-group" aria-labelledby="scholarships-and-honors">
+          <h3 id="scholarships-and-honors" class="section-group-heading">Honors</h3>
+          <ul class="record-list">
+            <li class="record-with-date">
+              <h4>Merit Student</h4>
+              <span class="record-date">2025</span>
+            </li>
+            <li>
+              <div class="record-with-date">
+                <h4>Outstanding Graduate</h4>
+                <span class="record-date">2024</span>
+              </div>
+              <p>University of Science and Technology of China</p>
+            </li>
+            <li class="record-with-date">
+              <h4>National Scholarship</h4>
+              <span class="record-date">2023</span>
+            </li>
+            <li class="record-with-date">
+              <h4>Shenzhen Stock Exchange Scholarship</h4>
+              <span class="record-date">2022</span>
+            </li>
+            <li class="record-with-date">
+              <h4>National Encouragement Scholarship</h4>
+              <span class="record-date">2021</span>
+            </li>
+            <li class="record-with-date">
+              <h4>Outstanding Freshman Scholarship</h4>
+              <span class="record-date">2020</span>
+            </li>
+          </ul>
+        </section>
+      </section>
+
+      <section id="service" aria-labelledby="service-heading">
+        <h2 id="service-heading">Service</h2>
+        <ul class="record-list">
+          <li class="record-with-date">
+            <h3>NeurIPS Reviewer</h3>
+            <span class="record-date">2026</span>
+          </li>
+          <li id="outreach">
+            <div class="record-with-date">
+              <h3>Popular Science Articles</h3>
+              <span class="record-date">2024–2025</span>
+            </div>
+            <p><a href="https://shb.cas.cn/kxpj/kpxw/202410/t20241016_7401679.html">Kepu China Frontier Technology Project</a></p>
+            <p><a href="https://cnic.cas.cn/">Computer Network Information Center, CAS</a></p>
+            <p>Contributed to seven articles explaining AI and emerging technologies to the public, published on Kepu China and other media channels.</p>
+            <details class="outreach-articles">
+              <summary>View articles (in Chinese)</summary>
+              <ul>
+                <li><a href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;classify=0&amp;ar_id=512323">What Is AI for Science?</a></li>
+                <li><a href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;classify=0&amp;ar_id=528031">How Does OpenAI o1 Solve Complex Problems?</a></li>
+                <li><a href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;classify=0&amp;ar_id=535025">Are Larger Language Models Less Reliable?</a></li>
+                <li><a href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;classify=0&amp;ar_id=560136">How Can We Detect AI Hallucinations?</a></li>
+                <li><a href="https://mp.weixin.qq.com/s/LZ0EMbFJYe_8tlW0RcLvxQ">Is Chinese More Efficient for AI? (DeepSeek Q&amp;A)</a></li>
+                <li><a href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;classify=0&amp;ar_id=618494">Are Computer-Generated Random Numbers Truly Random?</a></li>
+                <li><a href="https://www.kepuchina.cn/article/articleinfo?business_type=100&amp;classify=0&amp;ar_id=631945">The Bisheng-1 System for DNA Data Storage</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <div class="record-with-date">
+              <h3>Popular Science Video</h3>
+              <span class="record-date">2022</span>
+            </div>
+            <p><a href="https://www.bilibili.com/video/BV1oq4y1t7mL/">Conway’s Game of Life</a> (Bilibili)</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 Chen Wang</p>
+    </footer>
+  </div>
+</body>
+</html>
